@@ -107,7 +107,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "ACT 3 companion.md",
+                    "file": "Canoe Mountain.md",
                     "mode": "source",
                     "source": false,
                     "backlinks": true,
@@ -122,7 +122,7 @@
                     }
                   },
                   "icon": "lucide-file",
-                  "title": "ACT 3 companion"
+                  "title": "Canoe Mountain"
                 }
               },
               {
@@ -359,7 +359,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ACT 3 companion.md",
+                "file": "Canoe Mountain.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -397,8 +397,10 @@
   },
   "active": "731b770d308521ff",
   "lastOpenFiles": [
-    "Dual Weld.md",
+    "Bases/Destinations.base",
+    "Canoe Mountain.md",
     "ACT 3 companion.md",
+    "Dual Weld.md",
     "Penn Island Trip.md",
     "BarbMonk.md",
     "Penn Island Camping.md",
@@ -426,9 +428,6 @@
     "360 Photo exif metadata.md",
     "阿舅 Vacation.md",
     "attachments/Pasted image 20261026123053.png",
-    "8mways2l Blog.md",
-    "Camping Tent Setup.md",
-    "Bases/Destinations.base",
     "Bases/Trips.base",
     "——/attachments/Pasted image 20261003153443.png",
     "——/attachments/Pasted image 20261003152247.png",

@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "Canoe Mountain",
+      "path": "Canoe Mountain.md"
+    },
+    {
+      "basename": "Destinations",
+      "path": "Bases/Destinations.base"
+    },
+    {
       "basename": "ACT 3 companion",
       "path": "ACT 3 companion.md"
     },
@@ -105,10 +113,6 @@
       "path": "Camping Tent Setup.md"
     },
     {
-      "basename": "Destinations",
-      "path": "Bases/Destinations.base"
-    },
-    {
       "basename": "Worldwide Ski Resorts",
       "path": "Worldwide Ski Resorts.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Lakes Trips 2026",
       "path": "Lakes Trips 2026.md"
-    },
-    {
-      "basename": "Camping Drill I",
-      "path": "Camping Drill I.md"
     }
   ],
   "omittedPaths": [],
