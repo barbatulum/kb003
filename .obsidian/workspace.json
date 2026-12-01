@@ -107,7 +107,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "Canoe Mountain.md",
+                    "file": "2027 Trips Dashboard.md",
                     "mode": "source",
                     "source": false,
                     "backlinks": true,
@@ -122,7 +122,7 @@
                     }
                   },
                   "icon": "lucide-file",
-                  "title": "Canoe Mountain"
+                  "title": "2027 Trips Dashboard"
                 }
               },
               {
@@ -359,7 +359,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Canoe Mountain.md",
+                "file": "2027 Trips Dashboard.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -397,8 +397,11 @@
   },
   "active": "731b770d308521ff",
   "lastOpenFiles": [
-    "Bases/Destinations.base",
+    "2027 Trips.md",
+    "2027 Trips Dashboard.md",
+    "2027 暑假.md",
     "Canoe Mountain.md",
+    "Bases/Destinations.base",
     "ACT 3 companion.md",
     "Dual Weld.md",
     "Penn Island Trip.md",
@@ -414,7 +417,6 @@
     "獨木舟 Paddling Skills.md",
     "——/地址 Addresses.md",
     "attachments/Pasted image 20261121133845.png",
-    "2027 Trips Dashboard.md",
     "attachments/Pasted image 20261121133407.png",
     "attachments/Pasted image 20261121133327.png",
     "attachments/Pasted image 20261121133041.png",
@@ -424,7 +426,6 @@
     "Broughton Archipelago.md",
     "Light Cleric.md",
     "Shooter.md",
-    "2027 暑假.md",
     "360 Photo exif metadata.md",
     "阿舅 Vacation.md",
     "attachments/Pasted image 20261026123053.png",
