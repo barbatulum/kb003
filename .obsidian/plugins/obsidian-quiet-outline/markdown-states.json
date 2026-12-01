@@ -3204,12 +3204,12 @@
     "scroll": 0.2702702702702703,
     "cursor": {
       "from": {
-        "line": 1,
-        "ch": 62
+        "line": 6,
+        "ch": 23
       },
       "to": {
-        "line": 1,
-        "ch": 62
+        "line": 6,
+        "ch": 23
       }
     },
     "expandedKeys": []
