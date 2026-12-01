@@ -1,5 +1,5 @@
 ## 暑假
-[[Maligne Lake Trip]] > [[Broughton Archipelago]] > Discovery Islands 備案 
+[[Maligne Lake Trip]] > [[Broughton Archipelago]] > Deer Group > Discovery Islands 備案 
 
 ## Road Trip
 [ChatGPT - Northern BC Overlanding Destinations](https://chatgpt.com/share/6b0f0b0b-df24-83ea-a3c0-0bde1aa5ff3b)
