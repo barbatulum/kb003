@@ -2,9 +2,9 @@
 [[Maligne Lake Trip]] > [[Broughton Archipelago]] > Discovery Islands 備案 
 
 ## Road Trip
-[ChatGPT: Chat, Work, Create & Code with AI](https://chatgpt.com/c/6aecb84b-0adc-83ea-956f-d0e937c12deb)
+[ChatGPT - Northern BC Overlanding Destinations](https://chatgpt.com/share/6b0f0b0b-df24-83ea-a3c0-0bde1aa5ff3b)
 方案 A：Northwestern BC
-- 3–4 週｜約 2 個主要 Basecamp
+- 3–4 週｜約 2 個主要 Basecamp [ChatGPT - 路線景點比較](https://chatgpt.com/share/6afac507-f5b4-83ea-830c-68e059a4913a?ogimg=plain)
 - Smithers / Babine Mountains + Stewart / Meziadin。
 - 車程較少，仍然有冰河、FSR、山區健行與湖泊，而且可以在 Smithers 做完整補給。
 
