@@ -107,7 +107,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "2027 Trips Dashboard.md",
+                    "file": "Broughton Archipelago.md",
                     "mode": "source",
                     "source": false,
                     "backlinks": true,
@@ -122,7 +122,7 @@
                     }
                   },
                   "icon": "lucide-file",
-                  "title": "2027 Trips Dashboard"
+                  "title": "Broughton Archipelago"
                 }
               },
               {
@@ -359,7 +359,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "2027 Trips Dashboard.md",
+                "file": "Broughton Archipelago.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -397,8 +397,8 @@
   },
   "active": "731b770d308521ff",
   "lastOpenFiles": [
-    "2027 Trips.md",
     "2027 Trips Dashboard.md",
+    "2027 Trips.md",
     "2027 暑假.md",
     "Canoe Mountain.md",
     "Bases/Destinations.base",
