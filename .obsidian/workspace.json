@@ -83,7 +83,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "Penn Island Trip.md",
+                    "file": "Mount Robson Provincial Park.md",
                     "mode": "source",
                     "source": false,
                     "backlinks": true,
@@ -98,7 +98,7 @@
                     }
                   },
                   "icon": "lucide-file",
-                  "title": "Penn Island Trip"
+                  "title": "Mount Robson Provincial Park"
                 }
               },
               {
@@ -149,8 +149,7 @@
                   "title": "Penn Island Camping"
                 }
               }
-            ],
-            "currentTab": 1
+            ]
           }
         ],
         "direction": "horizontal"
@@ -359,7 +358,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Broughton Archipelago.md",
+                "file": "Mount Robson Provincial Park.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -395,16 +394,18 @@
       "notes-explorer:Notes explorer": false
     }
   },
-  "active": "731b770d308521ff",
+  "active": "dd88e309005c5f80",
   "lastOpenFiles": [
+    "Bases/Destinations.base",
+    "Mount Robson Provincial Park.md",
+    "Penn Island Trip.md",
+    "Broughton Archipelago.md",
     "2027 Trips Dashboard.md",
     "2027 Trips.md",
     "2027 暑假.md",
     "Canoe Mountain.md",
-    "Bases/Destinations.base",
     "ACT 3 companion.md",
     "Dual Weld.md",
-    "Penn Island Trip.md",
     "BarbMonk.md",
     "Penn Island Camping.md",
     "London Trip - 建築.md",
@@ -423,11 +424,8 @@
     "——/GoPro Remote.md",
     "——/GoPro Modes.md",
     "London Trip.md",
-    "Broughton Archipelago.md",
     "Light Cleric.md",
     "Shooter.md",
-    "360 Photo exif metadata.md",
-    "阿舅 Vacation.md",
     "attachments/Pasted image 20261026123053.png",
     "Bases/Trips.base",
     "——/attachments/Pasted image 20261003153443.png",
