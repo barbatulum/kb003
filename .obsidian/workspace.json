@@ -83,7 +83,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "Mount Robson Provincial Park.md",
+                    "file": "獨木舟 Paddling Skills.md",
                     "mode": "source",
                     "source": false,
                     "backlinks": true,
@@ -98,7 +98,31 @@
                     }
                   },
                   "icon": "lucide-file",
-                  "title": "Mount Robson Provincial Park"
+                  "title": "獨木舟 Paddling Skills"
+                }
+              },
+              {
+                "id": "cdf6aa1903246050",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Whistler 開車行程紀錄.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "Whistler 開車行程紀錄"
                 }
               },
               {
@@ -149,7 +173,8 @@
                   "title": "Penn Island Camping"
                 }
               }
-            ]
+            ],
+            "currentTab": 1
           }
         ],
         "direction": "horizontal"
@@ -358,7 +383,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Mount Robson Provincial Park.md",
+                "file": "Whistler 開車行程紀錄.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -394,10 +419,13 @@
       "notes-explorer:Notes explorer": false
     }
   },
-  "active": "dd88e309005c5f80",
+  "active": "cdf6aa1903246050",
   "lastOpenFiles": [
-    "Bases/Destinations.base",
+    "獨木舟 Paddling Skills.md",
+    "Whistler 開車行程紀錄.md",
+    "attachments/Pasted image 20261202093622.png",
     "Mount Robson Provincial Park.md",
+    "Bases/Destinations.base",
     "Penn Island Trip.md",
     "Broughton Archipelago.md",
     "2027 Trips Dashboard.md",
@@ -415,7 +443,6 @@
     "London Trip - 小眾展館.md",
     "London Trip - 逛街.md",
     "London Trip - 活動.md",
-    "獨木舟 Paddling Skills.md",
     "——/地址 Addresses.md",
     "attachments/Pasted image 20261121133845.png",
     "attachments/Pasted image 20261121133407.png",
@@ -432,7 +459,6 @@
     "——/attachments/Pasted image 20261003152247.png",
     "——/attachments/Pasted image 20261003151805.png",
     "——/attachments/Pasted image 20261003144852.png",
-    "——/attachments/Pasted image 20261003143105.png",
     "Bases/Blog Post Status.base",
     "Bases",
     "Untitled.canvas",

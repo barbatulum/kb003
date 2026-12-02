@@ -19,4 +19,12 @@
 	- 槳的後面的時候其實身體往前壓而不是往後仰 [ChatGPT](https://chatgpt.com/c/6ae8d071-0cd4-83e9-8845-209d815fe458)
 		- 槳在水中會有支撐力,特別是在後面的時候 [ChatGPT](https://chatgpt.com/c/6ae8d097-3b78-83ea-b374-b8295c6716a6)
 - 
-- 
+- [Facebook](https://www.facebook.com/photo.php?fbid=122120807192601689&set=a.122094817112601689&type=3&mibextid=wwXIfr&rdid=Zjz9eJRGUEGllIjJ&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1CTCZpJyLx%2F%3Fmibextid%3DwwXIfr#)
+![[Pasted image 20261202093622.png]]
+Paddle any moving river in New York and sooner or later you will see the water forming V shapes around rocks. Knowing which V to aim for is one of the most useful river reading skills you can learn, and it is easy to get backward. 🛶
+
+A V pointing downstream, with its wide open end facing upstream and its point aiming down the river, is usually the good one. It is a smooth, dark tongue of water flowing between two obstacles, and it often marks the deepest, cleanest channel through a riffle or rapid. A V pointing upstream is the opposite. Its point is aimed at you, and it usually forms where water splits around a rock sitting just under the surface. That is the one to steer around. 🌊
+
+Pick out your line from upstream, set your angle early, and paddle with purpose down the center of that downstream V. In winter, the stakes are higher, so pair good river reading with a drysuit, a snug life jacket, a helmet on rocky rivers, and a paddling partner. When in doubt, pull over and scout from shore before you commit. ❄️
+
+Follow Wild NY, and tell us: what New York river first taught you how to read moving water?
