@@ -7,6 +7,8 @@
 - [How to Kayak - Intro to Edge Control - YouTube](https://youtube.com/watch?v=OrVIOUcuTVc&si=54hkwkCIfWXPEEQ7)
 - [EnviroYak: Edging a Sea Kayak When Surfing - with Illustrations](http://enviroyak.blogspot.com/2020/03/edging-sea-kayak-when-surfing-with.html#:~:text=So%2C%20edging%20the%20kayak%20on,straight%20and%20on%20the%20wave.)
 - Low brace turn
+- [Facebook](https://www.facebook.com/reel/1699725698186831) T rescue船舉不起來時,先往外退然後再往船身拉,靠慣行讓船划到自己的船身上
+  ![[Pasted image 20261203094353.png]]
 - [[Kayak 平移技巧]]
 - Bow rudder bow draw
 - [A complete guide to Kayaking in Desolation Sound – The Trail of B.](https://thetrailofb.com/2022/11/06/kayak-guide-desolation-sound/)

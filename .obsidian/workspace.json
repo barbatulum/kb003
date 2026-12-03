@@ -131,7 +131,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "Broughton Archipelago.md",
+                    "file": "獨木舟 Paddling Skills.md",
                     "mode": "source",
                     "source": false,
                     "backlinks": true,
@@ -146,7 +146,7 @@
                     }
                   },
                   "icon": "lucide-file",
-                  "title": "Broughton Archipelago"
+                  "title": "獨木舟 Paddling Skills"
                 }
               },
               {
@@ -173,7 +173,8 @@
                   "title": "Penn Island Camping"
                 }
               }
-            ]
+            ],
+            "currentTab": 2
           }
         ],
         "direction": "horizontal"
@@ -382,7 +383,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "2027 Trips Dashboard.md",
+                "file": "獨木舟 Paddling Skills.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -418,17 +419,19 @@
       "notes-explorer:Notes explorer": false
     }
   },
-  "active": "dd88e309005c5f80",
+  "active": "731b770d308521ff",
   "lastOpenFiles": [
+    "attachments/Pasted image 20261203094353.png",
+    "Kayak 平移技巧.md",
+    "Broughton Archipelago.md",
+    "2027 Trips Dashboard.md",
     "獨木舟 Paddling Skills.md",
     "Penn Island Camping.md",
-    "Broughton Archipelago.md",
     "Whistler 開車行程紀錄.md",
     "attachments/Pasted image 20261202093622.png",
     "Mount Robson Provincial Park.md",
     "Bases/Destinations.base",
     "Penn Island Trip.md",
-    "2027 Trips Dashboard.md",
     "2027 Trips.md",
     "2027 暑假.md",
     "Canoe Mountain.md",
@@ -450,8 +453,6 @@
     "——/GoPro Remote.md",
     "——/GoPro Modes.md",
     "London Trip.md",
-    "Light Cleric.md",
-    "Shooter.md",
     "attachments/Pasted image 20261026123053.png",
     "Bases/Trips.base",
     "——/attachments/Pasted image 20261003153443.png",

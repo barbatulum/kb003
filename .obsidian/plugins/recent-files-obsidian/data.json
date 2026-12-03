@@ -1,20 +1,24 @@
 {
   "recentFiles": [
     {
-      "basename": "2027 Trips Dashboard",
-      "path": "2027 Trips Dashboard.md"
-    },
-    {
       "basename": "獨木舟 Paddling Skills",
       "path": "獨木舟 Paddling Skills.md"
     },
     {
-      "basename": "Penn Island Camping",
-      "path": "Penn Island Camping.md"
+      "basename": "Kayak 平移技巧",
+      "path": "Kayak 平移技巧.md"
     },
     {
       "basename": "Broughton Archipelago",
       "path": "Broughton Archipelago.md"
+    },
+    {
+      "basename": "2027 Trips Dashboard",
+      "path": "2027 Trips Dashboard.md"
+    },
+    {
+      "basename": "Penn Island Camping",
+      "path": "Penn Island Camping.md"
     },
     {
       "basename": "Whistler 開車行程紀錄",
@@ -195,10 +199,6 @@
     {
       "basename": "Tokyo Waterway",
       "path": "Tokyo Waterway.md"
-    },
-    {
-      "basename": "Chilko Lake",
-      "path": "Chilko Lake.md"
     }
   ],
   "omittedPaths": [],
