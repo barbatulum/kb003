@@ -83,7 +83,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "獨木舟 Paddling Skills.md",
+                    "file": "2027 Trips Dashboard.md",
                     "mode": "source",
                     "source": false,
                     "backlinks": true,
@@ -98,7 +98,7 @@
                     }
                   },
                   "icon": "lucide-file",
-                  "title": "獨木舟 Paddling Skills"
+                  "title": "2027 Trips Dashboard"
                 }
               },
               {
@@ -173,8 +173,7 @@
                   "title": "Penn Island Camping"
                 }
               }
-            ],
-            "currentTab": 1
+            ]
           }
         ],
         "direction": "horizontal"
@@ -383,7 +382,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Whistler 開車行程紀錄.md",
+                "file": "2027 Trips Dashboard.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -419,15 +418,16 @@
       "notes-explorer:Notes explorer": false
     }
   },
-  "active": "cdf6aa1903246050",
+  "active": "dd88e309005c5f80",
   "lastOpenFiles": [
     "獨木舟 Paddling Skills.md",
+    "Penn Island Camping.md",
+    "Broughton Archipelago.md",
     "Whistler 開車行程紀錄.md",
     "attachments/Pasted image 20261202093622.png",
     "Mount Robson Provincial Park.md",
     "Bases/Destinations.base",
     "Penn Island Trip.md",
-    "Broughton Archipelago.md",
     "2027 Trips Dashboard.md",
     "2027 Trips.md",
     "2027 暑假.md",
@@ -435,7 +435,6 @@
     "ACT 3 companion.md",
     "Dual Weld.md",
     "BarbMonk.md",
-    "Penn Island Camping.md",
     "London Trip - 建築.md",
     "London Trip - 展覽.md",
     "London Trips - 公園.md",
