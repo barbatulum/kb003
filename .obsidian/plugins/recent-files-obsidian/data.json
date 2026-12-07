@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Destinations",
+      "path": "Bases/Destinations.base"
+    },
+    {
       "basename": "獨木舟 Paddling Skills",
       "path": "獨木舟 Paddling Skills.md"
     },
@@ -27,10 +31,6 @@
     {
       "basename": "Mount Robson Provincial Park",
       "path": "Mount Robson Provincial Park.md"
-    },
-    {
-      "basename": "Destinations",
-      "path": "Bases/Destinations.base"
     },
     {
       "basename": "Penn Island Trip",
@@ -195,10 +195,6 @@
     {
       "basename": "Bowron Lake",
       "path": "Bowron Lake.md"
-    },
-    {
-      "basename": "Tokyo Waterway",
-      "path": "Tokyo Waterway.md"
     }
   ],
   "omittedPaths": [],
