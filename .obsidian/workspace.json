@@ -37,6 +37,30 @@
                 }
               },
               {
+                "id": "fc496420ac8cd28d",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "2026 Bardel Year-end Performance Review.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "2026 Bardel Year-end Performance Review"
+                }
+              },
+              {
                 "id": "de84059c8389113d",
                 "type": "leaf",
                 "state": {
@@ -70,7 +94,8 @@
                   "title": "8mways2l Blog"
                 }
               }
-            ]
+            ],
+            "currentTab": 1
           },
           {
             "id": "412e6dece3518ba5",
@@ -129,13 +154,24 @@
                 "id": "731b770d308521ff",
                 "type": "leaf",
                 "state": {
-                  "type": "bases",
+                  "type": "markdown",
                   "state": {
-                    "file": "Bases/Destinations.base",
-                    "viewName": "Table"
+                    "file": "BC 省最美的十大自駕公路排行榜.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
                   },
-                  "icon": "lucide-table",
-                  "title": "Destinations"
+                  "icon": "lucide-file",
+                  "title": "BC 省最美的十大自駕公路排行榜"
                 }
               },
               {
@@ -372,7 +408,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Kootenay.md",
+                "file": "BC 省最美的十大自駕公路排行榜.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -408,12 +444,14 @@
       "notes-explorer:Notes explorer": false
     }
   },
-  "active": "3612f88dce2519bf",
+  "active": "731b770d308521ff",
   "lastOpenFiles": [
+    "Bases/Destinations.base",
+    "BC 省最美的十大自駕公路排行榜.md",
+    "2026 Bardel Year-end Performance Review.md",
+    "Kootenay.md",
     "BarbMonk.md",
-    "Kootenay.md",
     "獨木舟 Paddling Skills.md",
-    "Kootenay.md",
     "attachments/Pasted image 20261203094353.png",
     "Kayak 平移技巧.md",
     "Broughton Archipelago.md",
@@ -422,7 +460,6 @@
     "Whistler 開車行程紀錄.md",
     "attachments/Pasted image 20261202093622.png",
     "Mount Robson Provincial Park.md",
-    "Bases/Destinations.base",
     "Penn Island Trip.md",
     "2027 Trips.md",
     "2027 暑假.md",
@@ -441,8 +478,6 @@
     "attachments/Pasted image 20261121133407.png",
     "attachments/Pasted image 20261121133327.png",
     "attachments/Pasted image 20261121133041.png",
-    "——/GoPro Remote.md",
-    "——/GoPro Modes.md",
     "attachments/Pasted image 20261026123053.png",
     "Bases/Trips.base",
     "——/attachments/Pasted image 20261003153443.png",

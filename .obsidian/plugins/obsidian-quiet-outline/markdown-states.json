@@ -3091,11 +3091,11 @@
     "cursor": {
       "from": {
         "line": 0,
-        "ch": 10
+        "ch": 0
       },
       "to": {
         "line": 0,
-        "ch": 10
+        "ch": 0
       }
     },
     "expandedKeys": []
@@ -3294,6 +3294,34 @@
       "to": {
         "line": 5,
         "ch": 22
+      }
+    },
+    "expandedKeys": []
+  },
+  "2026 Bardel Year-end Performance Review.md": {
+    "scroll": 20.87499936421712,
+    "cursor": {
+      "from": {
+        "line": 19,
+        "ch": 2
+      },
+      "to": {
+        "line": 19,
+        "ch": 50
+      }
+    },
+    "expandedKeys": []
+  },
+  "BC 省最美的十大自駕公路排行榜.md": {
+    "scroll": 45.310604360040095,
+    "cursor": {
+      "from": {
+        "line": 59,
+        "ch": 42
+      },
+      "to": {
+        "line": 59,
+        "ch": 42
       }
     },
     "expandedKeys": []
