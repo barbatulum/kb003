@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2027 Stewart and Smithers.md",
+                "file": "Maligne Lake Trip.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "2027 Stewart and Smithers"
+              "title": "Maligne Lake Trip"
             }
           }
         ]
@@ -187,9 +187,19 @@
               "icon": "refresh-ccw",
               "title": "Sync changes"
             }
+          },
+          {
+            "id": "6d10aaed242a69b2",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       },
       {
         "id": "58038f2bf6c310a7",
@@ -238,7 +248,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "2027 Stewart and Smithers.md",
+                "file": "Maligne Lake Trip.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -276,7 +286,9 @@
   },
   "active": "dd88e309005c5f80",
   "lastOpenFiles": [
+    "attachments/Pasted image 20261215141825.png",
     "2027 Stewart and Smithers.md",
+    "Maligne Lake Trip.md",
     "attachments/Pasted image 20261215100923.png",
     "attachments/Pasted image 20261215100908.png",
     "attachments/Pasted image 20261215100437.png",
@@ -310,7 +322,6 @@
     "London Trip - 演出.md",
     "London Trip - 小眾展館.md",
     "London Trip - 逛街.md",
-    "London Trip - 活動.md",
     "attachments/Pasted image 20261121133845.png",
     "Bases/Trips.base",
     "Bases/Blog Post Status.base",

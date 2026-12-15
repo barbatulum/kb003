@@ -1169,12 +1169,12 @@
     "scroll": 0,
     "cursor": {
       "from": {
-        "line": 7,
-        "ch": 0
+        "line": 2,
+        "ch": 9
       },
       "to": {
-        "line": 7,
-        "ch": 0
+        "line": 2,
+        "ch": 9
       }
     },
     "expandedKeys": []
