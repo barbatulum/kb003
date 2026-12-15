@@ -23,6 +23,9 @@
 - 3–4 週｜約 2 個主要 Basecamp
 - Smithers / Babine Mountains + Stewart / Meziadin。
 - 車程較少，仍然有冰河、FSR、山區健行與湖泊，而且可以在 Smithers 做完整補給。
+- United empire trail
+- Portland canal
+- 
 
 方案 B：Northwestern BC + Atlin
 - 4–5 週｜2–3 個 Basecamp
