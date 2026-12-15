@@ -3327,22 +3327,23 @@
     "expandedKeys": []
   },
   "2027 Stewart and Smithers.md": {
-    "scroll": 13.212200083940294,
+    "scroll": 8.541666746139526,
     "cursor": {
       "from": {
-        "line": 27,
-        "ch": 77
+        "line": 18,
+        "ch": 15
       },
       "to": {
-        "line": 27,
-        "ch": 77
+        "line": 18,
+        "ch": 15
       }
     },
     "expandedKeys": [
-      "item-1-4",
+      "item-1-7",
       "item-1-0",
-      "item-2-6",
-      "item-2-2"
+      "item-2-9",
+      "item-2-2",
+      "item-3-3"
     ]
   }
 }
