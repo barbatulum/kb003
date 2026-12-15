@@ -4,205 +4,34 @@
     "type": "split",
     "children": [
       {
-        "id": "a26e32999118f99c",
-        "type": "split",
+        "id": "412e6dece3518ba5",
+        "type": "tabs",
         "children": [
           {
-            "id": "50cd3632ea427fac",
-            "type": "tabs",
-            "dimension": 35.36804308797127,
-            "children": [
-              {
-                "id": "3612f88dce2519bf",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Kootenay.md",
-                    "mode": "source",
-                    "source": false,
-                    "backlinks": true,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
-                  },
-                  "icon": "lucide-file",
-                  "title": "Kootenay"
+            "id": "dd88e309005c5f80",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2027 Stewart and Smithers.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
                 }
               },
-              {
-                "id": "fc496420ac8cd28d",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "2026 Bardel Year-end Performance Review.md",
-                    "mode": "source",
-                    "source": false,
-                    "backlinks": true,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
-                  },
-                  "icon": "lucide-file",
-                  "title": "2026 Bardel Year-end Performance Review"
-                }
-              },
-              {
-                "id": "de84059c8389113d",
-                "type": "leaf",
-                "state": {
-                  "type": "notes-explorer",
-                  "state": {},
-                  "icon": "lucide-ghost",
-                  "title": "notes-explorer"
-                }
-              },
-              {
-                "id": "1c49ea92e8a7faec",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "8mways2l Blog.md",
-                    "mode": "source",
-                    "source": false,
-                    "backlinks": true,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
-                  },
-                  "icon": "lucide-file",
-                  "title": "8mways2l Blog"
-                }
-              }
-            ],
-            "currentTab": 1
-          },
-          {
-            "id": "412e6dece3518ba5",
-            "type": "tabs",
-            "dimension": 64.63195691202873,
-            "children": [
-              {
-                "id": "dd88e309005c5f80",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "2027 Trips Dashboard.md",
-                    "mode": "source",
-                    "source": false,
-                    "backlinks": true,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
-                  },
-                  "icon": "lucide-file",
-                  "title": "2027 Trips Dashboard"
-                }
-              },
-              {
-                "id": "cdf6aa1903246050",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Whistler 開車行程紀錄.md",
-                    "mode": "source",
-                    "source": false,
-                    "backlinks": true,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
-                  },
-                  "icon": "lucide-file",
-                  "title": "Whistler 開車行程紀錄"
-                }
-              },
-              {
-                "id": "731b770d308521ff",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "BC 省最美的十大自駕公路排行榜.md",
-                    "mode": "source",
-                    "source": false,
-                    "backlinks": true,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
-                  },
-                  "icon": "lucide-file",
-                  "title": "BC 省最美的十大自駕公路排行榜"
-                }
-              },
-              {
-                "id": "f60ca377b872f7f6",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Penn Island Camping.md",
-                    "mode": "source",
-                    "source": false,
-                    "backlinks": true,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
-                  },
-                  "icon": "lucide-file",
-                  "title": "Penn Island Camping"
-                }
-              }
-            ],
-            "currentTab": 2
+              "icon": "lucide-file",
+              "title": "2027 Stewart and Smithers"
+            }
           }
-        ],
-        "direction": "horizontal"
+        ]
       }
     ],
     "direction": "vertical"
@@ -359,7 +188,8 @@
               "title": "Sync changes"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       },
       {
         "id": "58038f2bf6c310a7",
@@ -408,7 +238,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "BC 省最美的十大自駕公路排行榜.md",
+                "file": "2027 Stewart and Smithers.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -444,20 +274,25 @@
       "notes-explorer:Notes explorer": false
     }
   },
-  "active": "731b770d308521ff",
+  "active": "dd88e309005c5f80",
   "lastOpenFiles": [
-    "Bases/Destinations.base",
+    "attachments/Pasted image 20261215100018.png",
+    "attachments/Pasted image 20261215100009.png",
+    "attachments/Pasted image 20261215095302.png",
+    "attachments/Pasted image 20261215095044.png",
+    "2027 Trips Dashboard.md",
+    "2027 Stewart and Smithers.md",
+    "Whistler 開車行程紀錄.md",
+    "Penn Island Camping.md",
     "BC 省最美的十大自駕公路排行榜.md",
-    "2026 Bardel Year-end Performance Review.md",
     "Kootenay.md",
+    "2026 Bardel Year-end Performance Review.md",
+    "Bases/Destinations.base",
     "BarbMonk.md",
     "獨木舟 Paddling Skills.md",
     "attachments/Pasted image 20261203094353.png",
     "Kayak 平移技巧.md",
     "Broughton Archipelago.md",
-    "2027 Trips Dashboard.md",
-    "Penn Island Camping.md",
-    "Whistler 開車行程紀錄.md",
     "attachments/Pasted image 20261202093622.png",
     "Mount Robson Provincial Park.md",
     "Penn Island Trip.md",
@@ -473,16 +308,12 @@
     "London Trip - 小眾展館.md",
     "London Trip - 逛街.md",
     "London Trip - 活動.md",
-    "——/地址 Addresses.md",
     "attachments/Pasted image 20261121133845.png",
     "attachments/Pasted image 20261121133407.png",
     "attachments/Pasted image 20261121133327.png",
     "attachments/Pasted image 20261121133041.png",
     "attachments/Pasted image 20261026123053.png",
     "Bases/Trips.base",
-    "——/attachments/Pasted image 20261003153443.png",
-    "——/attachments/Pasted image 20261003152247.png",
-    "——/attachments/Pasted image 20261003151805.png",
     "Bases/Blog Post Status.base",
     "Bases",
     "Untitled.canvas",

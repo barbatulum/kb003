@@ -3201,15 +3201,15 @@
     "expandedKeys": []
   },
   "2027 Trips Dashboard.md": {
-    "scroll": 0.2702702702702703,
+    "scroll": 0.7772272279884819,
     "cursor": {
       "from": {
-        "line": 6,
-        "ch": 23
+        "line": 19,
+        "ch": 1
       },
       "to": {
-        "line": 6,
-        "ch": 23
+        "line": 19,
+        "ch": 1
       }
     },
     "expandedKeys": []
@@ -3299,31 +3299,50 @@
     "expandedKeys": []
   },
   "2026 Bardel Year-end Performance Review.md": {
-    "scroll": 20.87499936421712,
+    "scroll": 11.547221819559732,
     "cursor": {
       "from": {
-        "line": 19,
-        "ch": 2
+        "line": 21,
+        "ch": 308
       },
       "to": {
-        "line": 19,
-        "ch": 50
+        "line": 21,
+        "ch": 308
       }
     },
     "expandedKeys": []
   },
   "BC 省最美的十大自駕公路排行榜.md": {
-    "scroll": 45.310604360040095,
+    "scroll": 3,
     "cursor": {
       "from": {
-        "line": 59,
-        "ch": 42
+        "line": 60,
+        "ch": 103
       },
       "to": {
-        "line": 59,
-        "ch": 42
+        "line": 60,
+        "ch": 103
       }
     },
     "expandedKeys": []
+  },
+  "2027 Stewart and Smithers.md": {
+    "scroll": 13.212200083940294,
+    "cursor": {
+      "from": {
+        "line": 27,
+        "ch": 77
+      },
+      "to": {
+        "line": 27,
+        "ch": 77
+      }
+    },
+    "expandedKeys": [
+      "item-1-4",
+      "item-1-0",
+      "item-2-6",
+      "item-2-2"
+    ]
   }
 }

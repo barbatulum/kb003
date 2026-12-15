@@ -1,20 +1,36 @@
 {
   "recentFiles": [
     {
+      "basename": "2027 Stewart and Smithers",
+      "path": "2027 Stewart and Smithers.md"
+    },
+    {
+      "basename": "2027 Trips Dashboard",
+      "path": "2027 Trips Dashboard.md"
+    },
+    {
+      "basename": "Whistler 開車行程紀錄",
+      "path": "Whistler 開車行程紀錄.md"
+    },
+    {
+      "basename": "Penn Island Camping",
+      "path": "Penn Island Camping.md"
+    },
+    {
       "basename": "BC 省最美的十大自駕公路排行榜",
       "path": "BC 省最美的十大自駕公路排行榜.md"
     },
     {
-      "basename": "Destinations",
-      "path": "Bases/Destinations.base"
+      "basename": "Kootenay",
+      "path": "Kootenay.md"
     },
     {
       "basename": "2026 Bardel Year-end Performance Review",
       "path": "2026 Bardel Year-end Performance Review.md"
     },
     {
-      "basename": "Kootenay",
-      "path": "Kootenay.md"
+      "basename": "Destinations",
+      "path": "Bases/Destinations.base"
     },
     {
       "basename": "BarbMonk",
@@ -31,18 +47,6 @@
     {
       "basename": "Broughton Archipelago",
       "path": "Broughton Archipelago.md"
-    },
-    {
-      "basename": "2027 Trips Dashboard",
-      "path": "2027 Trips Dashboard.md"
-    },
-    {
-      "basename": "Penn Island Camping",
-      "path": "Penn Island Camping.md"
-    },
-    {
-      "basename": "Whistler 開車行程紀錄",
-      "path": "Whistler 開車行程紀錄.md"
     },
     {
       "basename": "Mount Robson Provincial Park",
@@ -195,10 +199,6 @@
     {
       "basename": "Kentucky Lake",
       "path": "Kentucky Lake.md"
-    },
-    {
-      "basename": "Buccaneer Bay",
-      "path": "Buccaneer Bay.md"
     }
   ],
   "omittedPaths": [],
