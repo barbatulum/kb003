@@ -75,6 +75,7 @@ Meziadin Lake Provincial Park 的 2027 年營位預約，預計最早於 2027 �
 | ![[Pasted image 20261215100908.png]] | ![[Pasted image 20261215100923.png]] |                                      |
 
 ## Destinations
+- [Fish Creek Wildlife Observation Site](https://maps.app.goo.gl/TswMuRTwn6DgkMz86)
 ### Hiking Trails
 - [United Empire Trail](https://www.alltrails.com/explore/trail/canada/british-columbia/united-empire-trail)
 - [Ice Cave](https://www.alltrails.com/trail/canada/british-columbia/salmon-glacier-ice-cave)
