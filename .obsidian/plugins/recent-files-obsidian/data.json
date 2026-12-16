@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "Sweeney Mountain",
+      "path": "Sweeney Mountain.md"
+    },
+    {
+      "basename": "Destinations",
+      "path": "Bases/Destinations.base"
+    },
+    {
       "basename": "Maligne Lake Trip",
       "path": "Maligne Lake Trip.md"
     },
@@ -31,10 +39,6 @@
     {
       "basename": "2026 Bardel Year-end Performance Review",
       "path": "2026 Bardel Year-end Performance Review.md"
-    },
-    {
-      "basename": "Destinations",
-      "path": "Bases/Destinations.base"
     },
     {
       "basename": "BarbMonk",
@@ -195,10 +199,6 @@
     {
       "basename": "Maligne Lake",
       "path": "Maligne Lake.md"
-    },
-    {
-      "basename": "Love Lake",
-      "path": "Love Lake.md"
     }
   ],
   "omittedPaths": [],

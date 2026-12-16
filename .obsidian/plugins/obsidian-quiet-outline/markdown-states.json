@@ -3345,5 +3345,19 @@
       "item-2-2",
       "item-3-3"
     ]
+  },
+  "Sweeney Mountain.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 4,
+        "ch": 216
+      },
+      "to": {
+        "line": 4,
+        "ch": 193
+      }
+    },
+    "expandedKeys": []
   }
 }

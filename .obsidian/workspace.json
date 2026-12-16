@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Maligne Lake Trip.md",
+                "file": "Sweeney Mountain.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Maligne Lake Trip"
+              "title": "Sweeney Mountain"
             }
           }
         ]
@@ -248,7 +248,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Maligne Lake Trip.md",
+                "file": "Sweeney Mountain.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -286,9 +286,12 @@
   },
   "active": "dd88e309005c5f80",
   "lastOpenFiles": [
+    "Bases/Destinations.base",
+    "attachments/Pasted image 20261216103409.png",
+    "Sweeney Mountain.md",
+    "Maligne Lake Trip.md",
     "attachments/Pasted image 20261215141825.png",
     "2027 Stewart and Smithers.md",
-    "Maligne Lake Trip.md",
     "attachments/Pasted image 20261215100923.png",
     "attachments/Pasted image 20261215100908.png",
     "attachments/Pasted image 20261215100437.png",
@@ -302,13 +305,11 @@
     "BC 省最美的十大自駕公路排行榜.md",
     "Kootenay.md",
     "2026 Bardel Year-end Performance Review.md",
-    "Bases/Destinations.base",
     "BarbMonk.md",
     "獨木舟 Paddling Skills.md",
     "attachments/Pasted image 20261203094353.png",
     "Kayak 平移技巧.md",
     "Broughton Archipelago.md",
-    "attachments/Pasted image 20261202093622.png",
     "Mount Robson Provincial Park.md",
     "Penn Island Trip.md",
     "2027 Trips.md",
@@ -321,8 +322,6 @@
     "London Trips - 公園.md",
     "London Trip - 演出.md",
     "London Trip - 小眾展館.md",
-    "London Trip - 逛街.md",
-    "attachments/Pasted image 20261121133845.png",
     "Bases/Trips.base",
     "Bases/Blog Post Status.base",
     "Bases",
