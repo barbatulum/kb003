@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sweeney Mountain.md",
+                "file": "獨木舟 Paddling Skills.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Sweeney Mountain"
+              "title": "獨木舟 Paddling Skills"
             }
           }
         ]
@@ -248,7 +248,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Sweeney Mountain.md",
+                "file": "獨木舟 Paddling Skills.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -286,9 +286,9 @@
   },
   "active": "dd88e309005c5f80",
   "lastOpenFiles": [
+    "Sweeney Mountain.md",
     "Bases/Destinations.base",
     "attachments/Pasted image 20261216103409.png",
-    "Sweeney Mountain.md",
     "Maligne Lake Trip.md",
     "attachments/Pasted image 20261215141825.png",
     "2027 Stewart and Smithers.md",

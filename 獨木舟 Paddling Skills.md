@@ -1,4 +1,5 @@
 - [ACA Strokes & Maneuvers Refinement \| Eskape Kayak](http://eskapekayak.com/aca-instructor-certification-workshops/aca-strokes-maneuvers-refinement/)
+- [The Greenland Paddle: Strokes, Edge Control & Quiet Power - YouTube](https://www.youtube.com/watch?v=o6ITFmKcmcc)
 - [online sea kayaking 線上課](https://www.onlineseakayaking.com/subscriptions) ; Sea Kayak with Gordon Brown
 - [This video is about Downwind HD version. \| Surfski Center \| Facebook](https://fb.watch/E0tAaj0Saq/)
 - [Instagram](https://www.instagram.com/reel/DO6R8O4jecB/)
